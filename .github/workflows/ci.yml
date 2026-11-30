@@ -35,6 +35,8 @@ jobs:
         run: moon run cmd/audit
       - name: Shared text token workflow
         run: moon run cmd/shared-token
+      - name: Minimum-change token repair
+        run: moon run cmd/repair
       - name: Pinned same-task Palette Forge comparison
         if: runner.os == 'Linux'
         shell: bash
